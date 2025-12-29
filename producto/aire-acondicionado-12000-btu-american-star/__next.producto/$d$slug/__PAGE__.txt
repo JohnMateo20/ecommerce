@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[61815,["/ecommerce/_next/static/chunks/8301150090dde57d.js","/ecommerce/_next/static/chunks/ec324c7afeaf04b7.js","/ecommerce/_next/static/chunks/816c5aed9186a3df.js","/ecommerce/_next/static/chunks/f8d441b2f8b60391.js"],"default"]
+3:I[97367,["/ecommerce/_next/static/chunks/ff1a16fafef87110.js","/ecommerce/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"JuX8loUaiwLgSNLV6LSVU","rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"aire-acondicionado-12000-btu-american-star"}],[["$","script","script-0",{"src":"/ecommerce/_next/static/chunks/f8d441b2f8b60391.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

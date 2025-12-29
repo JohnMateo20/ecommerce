@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[61815,["/ecommerce/_next/static/chunks/d8b10dde546c5de4.js","/ecommerce/_next/static/chunks/dedc781b7663229a.js"],"default"]
+3:I[97367,["/ecommerce/_next/static/chunks/ff1a16fafef87110.js","/ecommerce/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"AMA47vQ4lKXzrD36zumrR","rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"refrigeradora-no-frost-300l-indurama"}],[["$","script","script-0",{"src":"/ecommerce/_next/static/chunks/dedc781b7663229a.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
